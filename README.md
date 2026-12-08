@@ -74,11 +74,41 @@ Open the app and follow onboarding. The app package is `app.muted`.
 
 - `versionCode` and `versionName` live in `app/build.gradle.kts`. Bump them for
   every distributed build.
-- Debug builds are signed with the developer's debug keystore. To update an
-  existing install in place, the same signing key must be used; otherwise
-  uninstall first (`adb uninstall app.muted`).
-- No release signing config is included. Add one before publishing a release
-  build, and keep the keystore out of git.
+- Debug builds use the developer's debug keystore. Release builds use the
+  keystore configured through `keystore.properties`.
+- Debug and release APKs are signed with different keys, so a device with the
+  debug build installed must uninstall it before installing a release APK
+  (`adb uninstall app.muted`).
+- Back up the release keystore and its passwords. Losing them means you can no
+  longer publish updates under the same app identity.
+
+#### Building a release APK
+
+1. Copy the example and fill in the values:
+
+   ```bash
+   cp keystore.properties.example keystore.properties
+   ```
+
+2. Create a keystore if you do not have one:
+
+   ```bash
+   keytool -genkeypair -v -keystore release.jks -alias muted \
+     -keyalg RSA -keysize 4096 -validity 10000
+   ```
+
+3. Build:
+
+   ```bash
+   ./gradlew :app:assembleRelease
+   ```
+
+4. The signed APK is written to
+   `app/build/outputs/apk/release/app-release.apk`.
+
+`keystore.properties` and `*.jks` / `*.keystore` are ignored by git. The release
+build is only signed when `keystore.properties` exists; otherwise Gradle
+produces an unsigned APK.
 
 ### Publishing to a repository
 
