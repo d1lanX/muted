@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">Muted</string>
+    <string name="header_title">muted</string>
+
+    <!-- Top bar -->
+    <string name="settings_title">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_settings">Settings</string>
+
+    <!-- Main screen -->
+    <string name="engine_state">Engine state: %1$s</string>
+    <string name="color_level">Color: %1$d%%</string>
+    <string name="reset_full_color">Reset to full color</string>
+    <string name="grant_shizuku_access">Grant Shizuku access</string>
+    <string name="result_ok">OK: %1$d%% via %2$s</string>
+    <string name="result_failed">FAILED: %1$s</string>
+
+    <!-- Engine states -->
+    <string name="engine_state_unknown">Unknown</string>
+    <string name="engine_state_shizuku_not_installed">Shizuku not installed</string>
+    <string name="engine_state_shizuku_not_running">Shizuku not running</string>
+    <string name="engine_state_shizuku_too_old">Shizuku too old</string>
+    <string name="engine_state_permission_needed">Permission needed</string>
+    <string name="engine_state_permission_denied">Permission denied</string>
+    <string name="engine_state_connecting">Connecting</string>
+    <string name="engine_state_ready">Ready</string>
+
+    <!-- Settings / diagnostics -->
+    <string name="settings_diagnostics">Diagnostics</string>
+    <string name="diagnostics_shizuku">Shizuku: %1$s</string>
+    <string name="diagnostics_access">Access: %1$s</string>
+    <string name="diagnostics_control">Color control: %1$s</string>
+    <string name="diagnostics_last_result">Last result: %1$s</string>
+    <string name="diagnostics_no_result">No color changes yet</string>
+    <string name="refresh_status">Refresh status</string>
+    <string name="get_shizuku">Get Shizuku</string>
+    <string name="update_shizuku">Update Shizuku</string>
+    <string name="open_shizuku">Open Shizuku</string>
+
+    <!-- Diagnostics values -->
+    <string name="shizuku_status_not_installed">Not installed</string>
+    <string name="shizuku_status_not_running">Not running</string>
+    <string name="shizuku_status_too_old">Too old</string>
+    <string name="shizuku_status_unknown">Unknown</string>
+    <string name="shizuku_status_running">Running</string>
+
+    <string name="access_status_not_granted">Not granted yet</string>
+    <string name="access_status_denied">Denied</string>
+    <string name="access_status_granted">Granted</string>
+    <string name="access_status_unknown">Unknown</string>
+
+    <string name="control_status_ready_untested">Ready (not tested yet)</string>
+    <string name="control_status_working_via">Working via %1$s</string>
+    <string name="control_status_connecting">Connecting</string>
+    <string name="control_status_waiting_for_access">Waiting for access</string>
+    <string name="control_status_blocked">Blocked</string>
+    <string name="control_status_unavailable">Unavailable</string>
+
+    <string name="settings_language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+
+    <string name="settings_onboarding">Onboarding</string>
+    <string name="settings_onboarding_body">Walk through the Shizuku setup again. Your color level is kept.</string>
+    <string name="restart_onboarding">Restart onboarding</string>
+
+    <!-- Onboarding: welcome -->
+    <string name="welcome_title">Make your phone a little boring</string>
+    <string name="welcome_body">This app lowers how colorful your whole screen is, so scrolling feels less rewarding. You choose the level with a slider.\n\nIt only changes display color. It doesn\'t see what you do on your phone and doesn\'t collect or send any data.</string>
+    <string name="welcome_body_setup">Full color control needs a one-time setup (about 5 minutes). We\'ll walk you through it.</string>
+    <string name="set_it_up">Set it up</string>
+
+    <!-- Onboarding: how it works -->
+    <string name="how_title">How this works</string>
+    <string name="how_body">Android doesn\'t let normal apps change the screen\'s color. Muted uses Shizuku, a free helper app that runs with the same privileges as a computer\'s ADB connection.\n\nYou start Shizuku once, then allow Muted in Shizuku. Shizuku runs a tiny part of Muted that can do exactly one thing: set how colorful the screen is. It can\'t read your screen, files, or personal data.\n\nNothing leaves your phone. You can revoke access in Shizuku at any time, and restarting your phone always brings full color back.</string>
+    <string name="got_it">Got it</string>
+
+    <!-- Onboarding: install Shizuku -->
+    <string name="install_title">1. Install Shizuku</string>
+    <string name="install_body">Shizuku is a free helper app. It lets apps you approve use a permission that Android normally keeps locked. We only use it to change screen color.</string>
+    <string name="install_continue">Come back here when it\'s installed. This screen continues by itself.</string>
+
+    <!-- Onboarding: start Shizuku -->
+    <string name="start_title">2. Start Shizuku</string>
+    <string name="start_body">1. Turn on Developer options if you haven\'t: Settings → About phone → tap Build number 7 times.\n\n2. In Developer options, turn on Wireless debugging. Stay on Wi-Fi.\n\n3. In Wireless debugging, choose Pair device with pairing code. Keep that screen open and note the code.\n\n4. Open Shizuku → Pairing, enter the code, then return to Shizuku and tap Start.\n\nOn a rooted phone you can skip wireless debugging and start Shizuku with Root instead.\n\nAfter restarting your phone, open Shizuku and tap Start again.</string>
+    <string name="open_developer_options">Open Developer options</string>
+    <string name="open_setup_guide">Step-by-step guide</string>
+    <string name="check_again">Check again</string>
+    <string name="start_continue">This screen continues automatically once Shizuku is running.</string>
+
+    <!-- Onboarding: Shizuku too old -->
+    <string name="too_old_title">Shizuku needs an update</string>
+    <string name="too_old_body">Your Shizuku version is too old. Update it from the store, then come back.</string>
+
+    <!-- Onboarding: grant access -->
+    <string name="grant_title">3. Allow this app</string>
+    <string name="grant_body">Shizuku will show a dialog asking to allow Muted. Say Allow.\n\nThis permission only lets Muted set the screen\'s color level through Shizuku. It can\'t run other commands, read your screen, or access your data.\n\nYou can remove it later in Shizuku → Authorized apps.</string>
+    <string name="continue_action">Continue</string>
+
+    <!-- Onboarding: connecting / denied -->
+    <string name="connecting_title">Connecting…</string>
+    <string name="connecting_body">Almost there. This takes a few seconds.</string>
+    <string name="denied_title">Access was declined</string>
+    <string name="denied_body">To use color control, open Shizuku, find the list of authorized apps, and allow this app. Then come back.</string>
+
+    <!-- Onboarding: try it -->
+    <string name="try_title">4. Try it</string>
+    <string name="try_body">Drag the slider and watch your screen. Lower means less color.</string>
+    <string name="try_reboot_note">Restarting your phone always brings full color back.</string>
+    <string name="try_error">Something went wrong:\n%1$s</string>
+    <string name="try_continue">It works, continue</string>
+
+    <!-- Onboarding: done -->
+    <string name="done_title">You\'re all set</string>
+    <string name="done_body">Pick the color level that makes your phone dull enough to put down but still usable. Change it any time from the app.</string>
+    <string name="done_finish">Finish</string>
+</resources>

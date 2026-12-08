@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidad de la app -->
+    <string name="app_name">Muted</string>
+    <string name="header_title">muted</string>
+
+    <!-- Barra superior -->
+    <string name="settings_title">Ajustes</string>
+    <string name="cd_back">Atrás</string>
+    <string name="cd_settings">Ajustes</string>
+
+    <!-- Pantalla principal -->
+    <string name="engine_state">Estado del motor: %1$s</string>
+    <string name="color_level">Color: %1$d%%</string>
+    <string name="reset_full_color">Restablecer color completo</string>
+    <string name="grant_shizuku_access">Conceder acceso a Shizuku</string>
+    <string name="result_ok">OK: %1$d%% mediante %2$s</string>
+    <string name="result_failed">ERROR: %1$s</string>
+
+    <!-- Estados del motor -->
+    <string name="engine_state_unknown">Desconocido</string>
+    <string name="engine_state_shizuku_not_installed">Shizuku no instalado</string>
+    <string name="engine_state_shizuku_not_running">Shizuku no está en ejecución</string>
+    <string name="engine_state_shizuku_too_old">Shizuku es demasiado antiguo</string>
+    <string name="engine_state_permission_needed">Permiso necesario</string>
+    <string name="engine_state_permission_denied">Permiso denegado</string>
+    <string name="engine_state_connecting">Conectando</string>
+    <string name="engine_state_ready">Listo</string>
+
+    <!-- Ajustes / diagnóstico -->
+    <string name="settings_diagnostics">Diagnóstico</string>
+    <string name="diagnostics_shizuku">Shizuku: %1$s</string>
+    <string name="diagnostics_access">Acceso: %1$s</string>
+    <string name="diagnostics_control">Control de color: %1$s</string>
+    <string name="diagnostics_last_result">Último resultado: %1$s</string>
+    <string name="diagnostics_no_result">Aún no hay cambios de color</string>
+    <string name="refresh_status">Actualizar estado</string>
+    <string name="get_shizuku">Obtener Shizuku</string>
+    <string name="update_shizuku">Actualizar Shizuku</string>
+    <string name="open_shizuku">Abrir Shizuku</string>
+
+    <!-- Valores del diagnóstico -->
+    <string name="shizuku_status_not_installed">No instalado</string>
+    <string name="shizuku_status_not_running">No está en ejecución</string>
+    <string name="shizuku_status_too_old">Demasiado antiguo</string>
+    <string name="shizuku_status_unknown">Desconocido</string>
+    <string name="shizuku_status_running">En ejecución</string>
+
+    <string name="access_status_not_granted">Aún no concedido</string>
+    <string name="access_status_denied">Denegado</string>
+    <string name="access_status_granted">Concedido</string>
+    <string name="access_status_unknown">Desconocido</string>
+
+    <string name="control_status_ready_untested">Listo (sin probar todavía)</string>
+    <string name="control_status_working_via">Funciona mediante %1$s</string>
+    <string name="control_status_connecting">Conectando</string>
+    <string name="control_status_waiting_for_access">Esperando acceso</string>
+    <string name="control_status_blocked">Bloqueado</string>
+    <string name="control_status_unavailable">No disponible</string>
+
+    <string name="settings_language">Idioma</string>
+    <string name="language_system">Predeterminado del sistema</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+
+    <string name="settings_onboarding">Introducción</string>
+    <string name="settings_onboarding_body">Repite la configuración de Shizuku. Se mantiene tu nivel de color.</string>
+    <string name="restart_onboarding">Reiniciar introducción</string>
+
+    <!-- Introducción: bienvenida -->
+    <string name="welcome_title">Haz tu teléfono un poco más aburrido</string>
+    <string name="welcome_body">Esta app reduce el color de toda la pantalla para que desplazarte resulte menos gratificante. Tú eliges el nivel con el control deslizante.\n\nSolo cambia el color de la pantalla. No ve lo que haces en el teléfono y no recopila ni envía datos.</string>
+    <string name="welcome_body_setup">El control total del color requiere una configuración única (unos 5 minutos). Te guiaremos paso a paso.</string>
+    <string name="set_it_up">Configurar</string>
+
+    <!-- Introducción: cómo funciona -->
+    <string name="how_title">Cómo funciona</string>
+    <string name="how_body">Android no permite que las apps normales cambien el color de la pantalla. Muted usa Shizuku, una app de ayuda gratuita que se ejecuta con los mismos privilegios que una conexión ADB de un ordenador.\n\nInicias Shizuku una vez y luego permites Muted en Shizuku. Shizuku ejecuta una pequeña parte de Muted que solo puede hacer una cosa: ajustar el color de la pantalla. No puede leer tu pantalla, tus archivos ni tus datos personales.\n\nNada sale de tu teléfono. Puedes revocar el acceso en Shizuku cuando quieras, y reiniciar el teléfono siempre devuelve el color completo.</string>
+    <string name="got_it">Entendido</string>
+
+    <!-- Introducción: instalar Shizuku -->
+    <string name="install_title">1. Instala Shizuku</string>
+    <string name="install_body">Shizuku es una app de ayuda gratuita. Permite que las apps que apruebes usen un permiso que Android normalmente mantiene bloqueado. Solo lo usamos para cambiar el color de la pantalla.</string>
+    <string name="install_continue">Vuelve aquí cuando esté instalada. Esta pantalla continúa sola.</string>
+
+    <!-- Introducción: iniciar Shizuku -->
+    <string name="start_title">2. Inicia Shizuku</string>
+    <string name="start_body">1. Activa las opciones de desarrollador si aún no lo has hecho: Ajustes → Acerca del teléfono → toca Número de compilación 7 veces.\n\n2. En las opciones de desarrollador, activa la Depuración inalámbrica. Mantente en Wi-Fi.\n\n3. En Depuración inalámbrica, elige Vincular dispositivo con código. Mantén esa pantalla abierta y anota el código.\n\n4. Abre Shizuku → Vinculación, introduce el código, vuelve a Shizuku y toca Iniciar.\n\nEn un teléfono rooteado puedes omitir la depuración inalámbrica e iniciar Shizuku con Root.\n\nDespués de reiniciar el teléfono, abre Shizuku y toca Iniciar de nuevo.</string>
+    <string name="open_developer_options">Abrir opciones de desarrollador</string>
+    <string name="open_setup_guide">Guía paso a paso</string>
+    <string name="check_again">Comprobar de nuevo</string>
+    <string name="start_continue">Esta pantalla continúa automáticamente cuando Shizuku esté en ejecución.</string>
+
+    <!-- Introducción: Shizuku antiguo -->
+    <string name="too_old_title">Shizuku necesita una actualización</string>
+    <string name="too_old_body">Tu versión de Shizuku es demasiado antigua. Actualízala desde la tienda y vuelve.</string>
+
+    <!-- Introducción: conceder acceso -->
+    <string name="grant_title">3. Permite esta app</string>
+    <string name="grant_body">Shizuku mostrará un diálogo para permitir Muted. Di Permitir.\n\nEste permiso solo permite que Muted ajuste el nivel de color de la pantalla mediante Shizuku. No puede ejecutar otros comandos, leer tu pantalla ni acceder a tus datos.\n\nPuedes quitarlo más tarde en Shizuku → Apps autorizadas.</string>
+    <string name="continue_action">Continuar</string>
+
+    <!-- Introducción: conectando / denegado -->
+    <string name="connecting_title">Conectando…</string>
+    <string name="connecting_body">Ya casi está. Tarda unos segundos.</string>
+    <string name="denied_title">Se denegó el acceso</string>
+    <string name="denied_body">Para usar el control de color, abre Shizuku, busca la lista de apps autorizadas y permite esta app. Luego vuelve.</string>
+
+    <!-- Introducción: pruébalo -->
+    <string name="try_title">4. Pruébalo</string>
+    <string name="try_body">Mueve el control deslizante y observa la pantalla. Menos porcentaje significa menos color.</string>
+    <string name="try_reboot_note">Reiniciar el teléfono siempre devuelve el color completo.</string>
+    <string name="try_error">Algo salió mal:\n%1$s</string>
+    <string name="try_continue">Funciona, continuar</string>
+
+    <!-- Introducción: listo -->
+    <string name="done_title">Todo listo</string>
+    <string name="done_body">Elige el nivel de color que haga tu teléfono lo bastante apagado para dejarlo pero aún usable. Cámbialo cuando quieras desde la app.</string>
+    <string name="done_finish">Finalizar</string>
+</resources>
